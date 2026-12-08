@@ -1,0 +1,20 @@
+{
+    // Use the project's own Python environment (.venv) for this folder.
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+
+    // Code Runner: run Python with the interpreter selected above ($pythonPath), not the system Python.
+    "code-runner.executorMap": {
+        "python": "$pythonPath -u $fullFileName"
+    },
+
+    // Code Runner can't prompt for arguments, so these files get theirs here.
+    // pom2_worklist.py runs on input.csv with a test barcode; any test file runs the whole test suite.
+    "code-runner.executorMapByGlob": {
+        "pom2_worklist.py": "cd $dir && $pythonPath -u $fileName input.csv TEST0001",
+        "test_*.py": "cd $workspaceRoot && $pythonPath -u -m unittest discover -s tests -v"
+    },
+
+    // Save the file before running it, and clear old output each run.
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.clearPreviousOutput": true
+}

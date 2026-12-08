@@ -1,0 +1,38 @@
+# Settings for pom2_worklist (POM2 activity assay worklist builder).
+# Keep this file next to pom2_worklist.exe. Each value is checked against its allowed range when the program starts.
+
+# --- Intermediate (dilution) plates ---
+# Plates are named <prefix>1, <prefix>2, ... in the worklist's Source and Intermediate columns.
+plate_name_prefix = "Plate"
+# Row letters and number of columns of one intermediate plate (96-well: ABCDEFGH and 12; 1 to 48 columns).
+plate_rows = "ABCDEFGH"
+plate_columns = 12
+# Most intermediate plates one run may use (1 to 20). Set it to the free deck nests for dilution plates.
+max_intermediate_plates = 5
+# Largest volume one intermediate well may hold, in uL (1 to 50000). 1:40 wells hold 800 uL, so use deep-well plates.
+max_well_volume = 1000
+# Dead volume: liquid that must stay in a well after the last aspiration from it, in uL (0 to 1000).
+min_left_volume = 10
+
+# --- Reaction (destination) plate ---
+# Row letters and number of columns, used to check every DestinationID is a real well (96-well: ABCDEFGH and 12).
+reaction_plate_rows = "ABCDEFGH"
+reaction_plate_columns = 12
+# Volume VENUS moves from each final dilution to the reaction plate, in uL (0.1 to 1000).
+# Keep it equal to the volume set in the VENUS method.
+reaction_transfer_volume = 25
+
+# --- Samples and volumes ---
+# Name written in the Source column when a step draws from the sample tube itself.
+source_name = "Sample"
+# Allowed TransferVolume range in uL (0.1 to 5000). The requirements give 10 to 100 uL.
+min_transfer_volume = 10
+max_transfer_volume = 100
+# Smallest DiluentVolume the channels should dispense, in uL (0 to 5000).
+min_diluent_volume = 10
+# Most a sample tube may give across all its preps, in uL (1 to 50000).
+# The requirements ask for 300 uL per tube but don't guarantee it; this leaves room for the tube's dead volume.
+max_sample_draw_volume = 250
+
+# How far the volumes may multiply out from the stated DilutionFactor, as a fraction (0 to 0.1; 0.001 = 0.1%).
+dilution_factor_tolerance = 0.001

@@ -1,0 +1,37 @@
+SampleBarcode,SampleType,DilutionFactor,SourceID,DestinationID,TransferVolume,DiluentVolume
+M15925-ambr_d7_002,Reactor,40,A1,B3,20,780
+M15925-ambr_d7_002,Reactor,800,A1,B3,10,190
+M15999-ambr_perm_d7_002,Permeate,40,B1,C3,20,780
+M15999-ambr_perm_d7_002,Permeate,800,B1,C3,10,190
+M16058-ambr_brx_d8_02,Reactor,40,C1,D3,20,780
+M16058-ambr_brx_d8_02,Reactor,800,C1,D3,10,190
+M16061-ambr_perm_d8_02,Permeate,40,D1,E3,20,780
+M16061-ambr_perm_d8_02,Permeate,800,D1,E3,10,190
+M16330-884BPDAmbr002 BRX D9,Reactor,40,E1,F3,20,780
+M16330-884BPDAmbr002 BRX D9,Reactor,800,E1,F3,10,190
+M16333-884BPDAmbr002 Perm D9,Permeate,40,F1,G3,20,780
+M16333-884BPDAmbr002 Perm D9,Permeate,800,F1,G3,10,190
+M16349-ambr_Brx_D10_002,Reactor,40,G1,H3,20,780
+M16349-ambr_Brx_D10_002,Reactor,800,G1,H3,10,190
+M16349-ambr_Brx_D10_002,Reactor,2000,G1,H3,80,120
+M16352-ambr_Perm_D10_002,Permeate,40,H1,A5,20,780
+M16352-ambr_Perm_D10_002,Permeate,800,H1,A5,10,190
+M16352-ambr_Perm_D10_002,Permeate,2000,H1,A5,80,120
+M15925-ambr_d7_002,Reactor,40,A1,B4,20,780
+M15925-ambr_d7_002,Reactor,800,A1,B4,10,190
+M15999-ambr_perm_d7_002,Permeate,40,B1,C4,20,780
+M15999-ambr_perm_d7_002,Permeate,800,B1,C4,10,190
+M16058-ambr_brx_d8_02,Reactor,40,C1,D4,20,780
+M16058-ambr_brx_d8_02,Reactor,800,C1,D4,10,190
+M16061-ambr_perm_d8_02,Permeate,40,D1,E4,20,780
+M16061-ambr_perm_d8_02,Permeate,800,D1,E4,10,190
+M16330-884BPDAmbr002 BRX D9,Reactor,40,E1,F4,20,780
+M16330-884BPDAmbr002 BRX D9,Reactor,800,E1,F4,10,190
+M16333-884BPDAmbr002 Perm D9,Permeate,40,F1,G4,20,780
+M16333-884BPDAmbr002 Perm D9,Permeate,800,F1,G4,10,190
+M16349-ambr_Brx_D10_002,Reactor,40,G1,H4,20,780
+M16349-ambr_Brx_D10_002,Reactor,800,G1,H4,10,190
+M16349-ambr_Brx_D10_002,Reactor,2000,G1,H4,80,120
+M16352-ambr_Perm_D10_002,Permeate,40,H1,A6,20,780
+M16352-ambr_Perm_D10_002,Permeate,800,H1,A6,10,190
+M16352-ambr_Perm_D10_002,Permeate,2000,H1,A6,80,120
